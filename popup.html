@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>YouTube AI Chat to PDF</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      body {
+        box-sizing: border-box;
+        width: 290px;
+        margin: 0;
+        padding: 18px;
+        font: 14px/1.45 system-ui, sans-serif;
+      }
+      h1 {
+        margin: 0;
+        font-size: 17px;
+      }
+      p {
+        margin: 8px 0 14px;
+      }
+      button {
+        width: 100%;
+        border: 0;
+        border-radius: 6px;
+        padding: 10px 12px;
+        background: #2456a6;
+        color: #fff;
+        font: inherit;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      button:disabled {
+        opacity: 0.65;
+        cursor: wait;
+      }
+      #status {
+        margin-bottom: 0;
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>YouTube AI Chat to PDF</h1>
+    <p>Keep the video's Ask panel open.</p>
+    <button id="export" type="button" disabled>Create PDF and Download</button>
+    <p id="status" role="status"></p>
+    <script src="vendor/pdf-lib.min.js"></script>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
